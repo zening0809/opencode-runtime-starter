@@ -1,0 +1,14 @@
+{
+  "name": "opencode-runtime-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "run": "node --experimental-strip-types src/cli/main.ts run",
+    "tui": "node --experimental-strip-types src/cli/main.ts tui",
+    "remember": "node --experimental-strip-types src/cli/main.ts remember",
+    "inspect": "node --experimental-strip-types src/cli/main.ts inspect",
+    "demo": "node --experimental-strip-types src/cli/main.ts run --task \"create file demo.txt with content hello from runtime\""
+  }
+}
